@@ -36,7 +36,7 @@ A practical checklist for improving AI visibility, based on data from 50,000+ AI
 
 - [ ] ~~Optimize for one AI and expect others to follow.~~ Position correlation between providers is weak to nonexistent. The strongest pair only reaches r=0.363, and most pairs are below r=0.3. [Evidence](findings/providers-disagree.md)
 
-- [ ] ~~Invest in YouTube for AI visibility.~~ YouTube has a 0.4% contributing rate despite being heavily cited. AI uses YouTube as a reference but not as evidence for business recommendations. [Evidence](findings/platform-effects.md)
+- [ ] ~~Treat YouTube as a top priority for AI visibility.~~ ChatGPT and Claude do not cite YouTube at all. Google AI is the only provider that occasionally uses YouTube as supporting evidence, and even then at a low rate. Worth producing only after the higher-leverage items above are in place. [Evidence](findings/youtube-invisible.md)
 
 - [ ] ~~Worry about AI being random.~~ When a business appears in AI responses, it keeps the same position 80% of the time across repeated checks. Recommendations are driven by sources, not chance. [Evidence](findings/position-stability.md)
 

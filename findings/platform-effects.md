@@ -32,7 +32,7 @@ Not all citations actually support the business being recommended. The "contribu
 | YouTube | 0.4% |
 | TikTok | 0.0% |
 
-Facebook and Instagram have meaningfully higher contributing rates than X/Twitter and YouTube. YouTube is cited frequently by AI but almost never as a contributing source for business recommendations.
+Facebook and Instagram have meaningfully higher contributing rates than X/Twitter and YouTube. YouTube has a more nuanced story: ChatGPT and Claude do not cite it at all; Grok and Perplexity cite it but never as supporting evidence; Google AI is the only provider where YouTube ever contributes, and even there only ~2% of its YouTube citations actually back a recommendation. See the [dedicated YouTube finding](youtube-invisible.md) for the full per-provider breakdown.
 
 ## Google Business Profile
 
